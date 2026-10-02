@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_shovel"
+        "recipes": "shiftism:shifted_shovel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

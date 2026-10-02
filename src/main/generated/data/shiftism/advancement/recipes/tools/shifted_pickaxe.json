@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_pickaxe"
+        "recipes": "shiftism:shifted_pickaxe"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

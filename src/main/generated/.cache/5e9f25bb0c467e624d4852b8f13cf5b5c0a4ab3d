@@ -1,0 +1,19 @@
+// 26.3	-999999999-01-01T00:00:00	shiftism/Tags for minecraft:item
+1416b03f14aadfebefe65886a886016b6a790744 data/minecraft/tags/item/axes.json
+2b27e04837340af88c7bd6a025ededab660908ca data/minecraft/tags/item/chest_armor.json
+a03c3503b48eb4d78d77ee628062e3baf3c71b9e data/minecraft/tags/item/enchantable/armor.json
+2b27e04837340af88c7bd6a025ededab660908ca data/minecraft/tags/item/enchantable/chest_armor.json
+39fe9995785fe3a0a75e6f0ace060c8908cfcbff data/minecraft/tags/item/enchantable/durability.json
+2d8e72b236136ca3ef90b16c2f9b7eb50b59054a data/minecraft/tags/item/enchantable/foot_armor.json
+f52887c6b1b4d92292a4b53d481b1ace00442c47 data/minecraft/tags/item/enchantable/head_armor.json
+7b1d2014c7be3fe13142b01056a2fa5dd9e76244 data/minecraft/tags/item/enchantable/leg_armor.json
+e786c51ec77b04382ab5b64cde8ae99a865d9d87 data/minecraft/tags/item/enchantable/mining.json
+42796b7b04d4c98ee4865531881823f197b594e2 data/minecraft/tags/item/enchantable/weapon.json
+2d8e72b236136ca3ef90b16c2f9b7eb50b59054a data/minecraft/tags/item/foot_armor.json
+f52887c6b1b4d92292a4b53d481b1ace00442c47 data/minecraft/tags/item/head_armor.json
+9c2488ce3ce6b57a998c921eadee3f6619454c3b data/minecraft/tags/item/hoes.json
+7b1d2014c7be3fe13142b01056a2fa5dd9e76244 data/minecraft/tags/item/leg_armor.json
+db6f95f1d20d766df0ec7cb99aca93c5e13e38ff data/minecraft/tags/item/pickaxes.json
+814ecaea81268a49861a1d5722fd05d80d1b0d32 data/minecraft/tags/item/shovels.json
+42796b7b04d4c98ee4865531881823f197b594e2 data/minecraft/tags/item/swords.json
+f76594e4e4c865f4a279e84f311c4fe1f35a4b32 data/shiftism/tags/item/shifted_repair.json

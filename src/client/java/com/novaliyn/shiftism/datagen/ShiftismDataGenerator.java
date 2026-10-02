@@ -1,6 +1,6 @@
 package com.novaliyn.shiftism.datagen;
 
-import com.novaliyn.shiftism.ShiftismConfiguredFeatures;
+import com.novaliyn.shiftism.ShiftismFeatures;
 import com.novaliyn.shiftism.ShiftismPlacedFeatures;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
@@ -23,7 +23,7 @@ public class ShiftismDataGenerator implements DataGeneratorEntrypoint {
 
 	@Override
 	public void buildRegistry(RegistrySetBuilder registryBuilder) {
-		registryBuilder.add(Registries.FEATURE_TYPE, ShiftismConfiguredFeatures::configure);
+		registryBuilder.add(Registries.FEATURE, ShiftismFeatures::configure);
 		registryBuilder.add(Registries.PLACED_FEATURE, ShiftismPlacedFeatures::configure);
 
 	}

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_rod"
+        "recipes": "shiftism:shifted_rod"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

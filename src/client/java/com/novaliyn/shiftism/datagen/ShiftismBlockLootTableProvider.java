@@ -12,8 +12,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
-import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 public class ShiftismBlockLootTableProvider extends FabricBlockLootSubProvider {
 	protected ShiftismBlockLootTableProvider(FabricPackOutput dataOutput, CompletableFuture<HolderLookup.Provider> registryLookup) {
@@ -27,7 +26,7 @@ public class ShiftismBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ShiftismBlocks.TRANSGENDER_FLAG);
         dropSelf(ShiftismBlocks.SHIFTED_BLOCK);
         dropSelf(ShiftismBlocks.SHIFTED_PEG);
-        add(ShiftismBlocks.SHIFTED_ORE, LootTable.lootTable().withPool(applyExplosionCondition(ShiftismBlocks.SHIFTED_ORE, LootPool.lootPool().setRolls(new UniformGenerator(new ConstantValue(1), new ConstantValue(3))).add(LootItem.lootTableItem(ShiftismItems.IMPURE_SHIFTED_DUST)))));
+        add(ShiftismBlocks.SHIFTED_ORE, LootTable.lootTable().withPool(applyExplosionCondition(ShiftismBlocks.SHIFTED_ORE, LootPool.lootPool().setRolls(ContextIntProviders.between(1, 3)).add(LootItem.lootTableItem(ShiftismItems.IMPURE_SHIFTED_DUST)))));
 		dropOther(ShiftismBlocks.NEBULITE_WEB,	ShiftismItems.NEBULITE_THREAD);
 
 	}

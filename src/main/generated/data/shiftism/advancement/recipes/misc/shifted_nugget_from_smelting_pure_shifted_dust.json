@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_nugget_from_smelting_pure_shifted_dust"
+        "recipes": "shiftism:shifted_nugget_from_smelting_pure_shifted_dust"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

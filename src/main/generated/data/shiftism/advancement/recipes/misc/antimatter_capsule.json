@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:antimatter_capsule"
+        "recipes": "shiftism:antimatter_capsule"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

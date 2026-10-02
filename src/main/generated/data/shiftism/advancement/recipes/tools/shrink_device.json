@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shrink_device"
+        "recipes": "shiftism:shrink_device"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

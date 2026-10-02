@@ -12,7 +12,6 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricAdvancementProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.advancements.AdvancementType;
-import net.minecraft.advancements.predicates.ContextAwarePredicate;
 import net.minecraft.advancements.triggers.CriteriaTriggers;
 import net.minecraft.advancements.triggers.InventoryChangeTrigger;
 import net.minecraft.advancements.triggers.PlayerTrigger.TriggerInstance;
@@ -29,11 +28,11 @@ public class ShiftismAdvancementProvider extends FabricAdvancementProvider {
 	public void generateAdvancement(HolderLookup.Provider wrapperLookup, Consumer<AdvancementHolder> consumer) {
 
         AdvancementHolder shiftismIntro = Advancement.Builder.advancement()
-        .display (
+        .rootDisplay (
             ShiftismItems.MYSTIC_APPLE,
             Component.literal("Shiftism"),
             Component.literal("Welcome to Shiftism, there is a weird buzzing noise coming from the end."),
-            Identifier.withDefaultNamespace("gui/advancements/backgrounds/adventure"), 
+			Identifier.withDefaultNamespace("gui/advancements/backgrounds/adventure"),
             AdvancementType.TASK,
             true,
             true,
@@ -48,7 +47,6 @@ public class ShiftismAdvancementProvider extends FabricAdvancementProvider {
 				ShiftismItems.IMPURE_SHIFTED_DUST,
 				Component.literal("Obtained Impure Shifted Dust"), 
 				Component.literal("Now what do you do? Hot and Glowy?"),
-				null,
                 AdvancementType.TASK, 
 				true, 
 				true, 

@@ -7,6 +7,7 @@ import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.VerticalAnchor;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.heightproviders.UniformHeight;
 import net.minecraft.world.level.levelgen.placement.BiomeFilter;
 import net.minecraft.world.level.levelgen.placement.CountPlacement;
@@ -22,7 +23,7 @@ public class ShiftismPlacedFeatures {
     );
     
     public static void configure(BootstrapContext<PlacedFeature> context) {
-        HolderGetter<ConfiguredFeature<?, ?>> configuredFeatures = context.lookup(Registries.FEATURE_TYPE);
+        HolderGetter<Feature> features = context.lookup(Registries.FEATURE);
 
         List<PlacementModifier> shiftedOreVeinModifiers = List.of(
             CountPlacement.of(2), 
@@ -32,7 +33,7 @@ public class ShiftismPlacedFeatures {
         );
 
         context.register(SHIFTED_ORE_PLACED_KEY, new PlacedFeature(
-            configuredFeatures.getOrThrow(ShiftismConfiguredFeatures.SHIFTED_ORE_VEIN_CONFIGURED_KEY),
+            features.getOrThrow(ShiftismFeatures.SHIFTED_ORE_VEIN_FEATURE_KEY),
             shiftedOreVeinModifiers
         ));
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:transgender_flag"
+        "recipes": "shiftism:transgender_flag"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

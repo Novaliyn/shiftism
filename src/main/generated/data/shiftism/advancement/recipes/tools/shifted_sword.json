@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_sword"
+        "recipes": "shiftism:shifted_sword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

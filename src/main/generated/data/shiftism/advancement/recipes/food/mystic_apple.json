@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:mystic_apple"
+        "recipes": "shiftism:mystic_apple"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_peg"
+        "recipes": "shiftism:shifted_peg"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

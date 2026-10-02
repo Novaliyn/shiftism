@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_gem"
+        "recipes": "shiftism:shifted_gem"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

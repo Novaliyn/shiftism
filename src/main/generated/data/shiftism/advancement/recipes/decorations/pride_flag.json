@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:pride_flag"
+        "recipes": "shiftism:pride_flag"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

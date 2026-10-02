@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "shiftism:shifted_helmet"
+        "recipes": "shiftism:shifted_helmet"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
