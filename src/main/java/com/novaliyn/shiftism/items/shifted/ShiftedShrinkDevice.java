@@ -5,7 +5,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
 public class ShiftedShrinkDevice extends Item {
@@ -15,7 +14,6 @@ public class ShiftedShrinkDevice extends Item {
 
     @Override
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
-        ItemStack itemStack = player.getItemInHand(hand);
 
         if (!level.isClientSide()) {
             var scaleAttribute = player.getAttribute(Attributes.SCALE);
