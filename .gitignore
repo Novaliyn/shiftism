@@ -1,6 +1,7 @@
 # gradle
 
 .gradle/
+src/main/generated/.cache/
 build/
 out/
 classes/

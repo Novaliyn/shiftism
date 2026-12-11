@@ -24,8 +24,10 @@ public class AntimatterCapsule extends Item {
                 Player player = (Player) owner;
                 if (player.tickCount % 20 == 0) {
                     itemStack.setDamageValue(itemStack.getDamageValue() +1);
-                    if (itemStack.getDamageValue() >= 1200) {
-                        player.playSound(SoundEvents.PLAYER_DEATH, 1.0f, 2.0f);
+                    if (itemStack.getDamageValue() >= 12) {
+                        for(int i = 0; i < 10; i++) {
+                            owner.playSound(SoundEvents.EXPERIENCE_ORB_PICKUP, 8.0f, 6.0f);
+                        }
                         int slotIndex = player.getInventory().findSlotMatchingItem(itemStack);
                             if (slotIndex != -1) {
                                 player.getInventory().setItem(slotIndex, new ItemStack(ShiftismItems.NEBULITE_CHUNK));
