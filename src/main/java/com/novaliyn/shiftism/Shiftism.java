@@ -27,6 +27,7 @@ public class Shiftism implements ModInitializer {
 		ShiftismItems.initialize();
 
 		LOGGER.info("OMG HAIII! Its me " + MOD_ID + "! I was made by Novaliyn!");
+		LOGGER.info("TRANS RIGHTS ARE HUMAN RIGHTS");
 
 		//Generation
 		BiomeModifications.addFeature(BiomeSelectors.foundInTheEnd(), GenerationStep.Decoration.UNDERGROUND_ORES, ShiftismPlacedFeatures.SHIFTED_ORE_PLACED_KEY);
