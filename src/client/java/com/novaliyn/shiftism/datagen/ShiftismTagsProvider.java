@@ -18,6 +18,7 @@ public class ShiftismTagsProvider extends FabricTagsProvider.ItemTagsProvider {
 	@Override
 	protected void addTags(HolderLookup.Provider wrapperLookup) {
 		builder(ShiftismItemIds.SHIFTED_REPAIR).add(ShiftismItemIds.SHIFTED_INGOT).setReplace(true);
+		builder(ShiftismItemIds.NEBULITE_REPAIR).add(ShiftismItemIds.NEBULITE_CHUNK).setReplace(true);
 		//helmet
 		builder(ItemTags.DURABILITY_ENCHANTABLE).add(ShiftismItemIds.SHIFTED_HELMET);
 		builder(ItemTags.ARMOR_ENCHANTABLE).add(ShiftismItemIds.SHIFTED_HELMET);

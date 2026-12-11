@@ -12,6 +12,7 @@ public class ShiftismDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
+		pack.addProvider(ShiftismBlockTagsProvider::new);
 		pack.addProvider(ShiftismLangProvider::new);
 		pack.addProvider(ShiftismModelProvider::new);
 		pack.addProvider(ShiftismTagsProvider::new);

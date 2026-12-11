@@ -16,6 +16,7 @@ public class ShiftismBlockTagsProvider extends FabricTagsProvider.BlockTagsProvi
 
 	@Override
 	protected void addTags(HolderLookup.Provider wrapperLookup) {
-		builder(ShiftismItems.INCORRECT_FOR_SHIFTED_TOOL).forceAddTag(BlockTags.INCORRECT_FOR_NETHERITE_TOOL);
+		builder(ShiftismItems.INCORRECT_FOR_SHIFTED_TOOL).forceAddTag(BlockTags.INCORRECT_FOR_DIAMOND_TOOL);
+		builder(ShiftismItems.INCORRECT_FOR_NEBULITE_TOOL).forceAddTag(BlockTags.INCORRECT_FOR_NETHERITE_TOOL);
 	}
 }
